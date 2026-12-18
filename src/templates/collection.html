@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Collect Your Drink</title>
+    <style>
+        body { text-align: center; font-family: sans-serif; }
+        img { width: 240px; }
+    </style>
+</head>
+<body>
+
+<h1>Payment Successful!</h1>
+
+<p>Order ID: <strong>{{ order_id }}</strong></p>
+<p>Drink: <strong>{{ drink }}</strong></p>
+
+<img src="{{ collection_qr }}" alt="Collection QR code">
+
+<p>At the machine, press <strong>2 (Online Order)</strong> and show this QR code to the camera.</p>
+
+<a href="{{ url_for('menu') }}">Order another drink</a>
+
+</body>
+</html>

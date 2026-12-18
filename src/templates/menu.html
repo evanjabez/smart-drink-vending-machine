@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Beverage Machine</title>
+</head>
+<body>
+    <h1>Smart Beverage Machine</h1>
+
+    <h2>Menu</h2>
+
+    <form action="/payment" method="POST">
+        {% for drink in drinks %}
+        <label>
+            <input type="radio" name="drink" value="{{ drink }}" {% if loop.first %}required{% endif %}>
+            {{ drink }} - ${{ "%.2f"|format(prices[drink]) }}
+        </label><br>
+        {% endfor %}
+
+        <br>
+        <button type="submit">Proceed to Payment</button>
+    </form>
+
+</body>
+</html>
